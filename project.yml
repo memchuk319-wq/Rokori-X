@@ -1,0 +1,21 @@
+
+name: RokoriX
+
+options:
+  bundleIdPrefix: com.rokorix
+  deploymentTarget:
+    iOS: "15.0"
+
+targets:
+  RokoriX:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.rokorix.app
+        PRODUCT_NAME: RokoriX
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Rokori X
